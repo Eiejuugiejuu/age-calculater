@@ -1,0 +1,155 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+    margin: 0;
+}
+
+.container {
+    background-color: #fff;
+    padding: 10px 20px 20px 20px; 
+    border-radius: 0;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    width: 400px;
+}
+
+/* --- Result Section Styling --- */
+.result-box {
+    border: none;
+    margin-bottom: 5px;
+}
+
+.header {
+    background-color: #5c8b3a; 
+    color: white;
+    padding: 8px 10px;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.result-text {
+    padding: 10px 0;
+    line-height: 1.3;
+    font-size: 1.1em;
+}
+
+.result-text p {
+    margin: 2px 0;
+}
+
+.result-text strong {
+    font-size: 1.2em;
+    display: inline;
+    margin-bottom: 0;
+}
+
+/* --- Calendar Display Styling --- */
+.calendar-display {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0 20px 0;
+    gap: 10px;
+}
+
+.calendar-box {
+    width: 48%; 
+    text-align: center;
+    font-size: 0.75em;
+    padding-right: 5px;
+}
+
+.calendar-month-header {
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-align: left;
+    font-size: 1.1em;
+}
+
+.calendar-box table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.calendar-box th, .calendar-box td {
+    border: none;
+    padding: 2px 0;
+    height: 20px;
+    width: calc(100% / 7);
+    text-align: center;
+}
+
+.calendar-box th {
+    font-weight: normal;
+    color: #333;
+}
+
+.calendar-box tbody td {
+    font-size: 13px;
+    border: 1px solid white; 
+}
+/* Yellow highlight for the selected day */
+.calendar-box .highlight-date {
+    background-color: #fffe82;
+    padding: 2px 0;
+    border: 1px solid #ffc300; 
+}
+
+
+/* --- Input Form Styling --- */
+.input-form {
+    padding-top: 15px;
+    border-top: 1px solid #ccc;
+}
+
+.input-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.input-row label {
+    font-weight: bold;
+    color: #333;
+    flex-basis: 35%;
+    margin-right: 10px;
+    white-space: nowrap;
+}
+
+.date-select, .year-input {
+    padding: 4px;
+    border: 1px solid #ccc;
+    border-radius: 0;
+    margin-right: 5px;
+    font-size: 1em;
+    height: 30px;
+}
+
+.year-input {
+    width: 60px;
+    text-align: center;
+}
+
+/* --- Calculate Button Styling --- */
+button {
+    background-color: #5c8b3a; 
+    color: white;
+    padding: 8px 15px;
+    border: 1px solid #4a702d; 
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1.1em;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.play-icon {
+    font-size: 1.2em;
+    margin-left: 5px;
+}

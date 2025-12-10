@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Age Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        
+        <div id="result-area" style="display:none;"> 
+            <div class="result-box">
+                <div class="header">Result</div>
+                <div id="result-age" class="result-text">
+                    </div>
+            </div>
+
+            <div class="calendar-display" id="calendar-container">
+                </div>
+        </div>
+        
+        <div class="input-form">
+            
+            <div class="input-row">
+                <label>Date of Birth</label>
+                <select id="dob-month" class="date-select"></select>
+                <select id="dob-day" class="date-select"></select>
+                <input type="text" id="dob-year" value="2010" class="year-input">
+            </div>
+
+            <div class="input-row">
+                <label>Age at the Date of</label>
+                <select id="calc-month" class="date-select"></select>
+                <select id="calc-day" class="date-select"></select>
+                <input type="text" id="calc-year" value="" class="year-input">
+            </div>
+
+            <button onclick="calculateAge()">
+                Calculate <span class="play-icon">►</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="script2.js"></script>
+</body>
+</html>
